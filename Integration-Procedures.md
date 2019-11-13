@@ -29,7 +29,7 @@ The below example(s) assume upgrading from 3.5.2 to 3.5.3 (LAE15.0.2 to LAE15.0.
 1. `git merge LAE_1503_STABLE` (merge stable integration branch into the new contrib integration branch)
 1. For *summer releases only* pull in new contrib code (see below)
 1. Update the manifest (the section in `LAE_readme.md` describing the contrib modules) if needed
-1. Test (see above)
+1. Test. We do not run automated tests for package branches, so you should confirm smooth upgrade in a browser.
 
 ### Pulling in contrib code (modules/plugins/packages) with subtree
 
