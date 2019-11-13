@@ -21,11 +21,7 @@ The below example(s) assume upgrading from 3.5.2 to 3.5.3 (LAE15.0.2 to LAE15.0.
     - `:%s/3.5.2/3.5.3/g`
     - `:%s/15.0.2/15.0.3/g`
 1.  Test (push to GitHub and let Travis do the rest)
-    -  There are some known errors in the PHPUnit tests:
-        -  `core_ddl_testcase::test_row_size_limits`
-        -  `core_dml_testcase::test_unique_index_collation_trouble`
-        -  `core_dml_testcase::test_sql_binary_equal`
-        -  `Problem detected in environment (custom_check:unsupported_db_table_row_format)`
+
 
 ## Package branch
 
