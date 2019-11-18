@@ -112,16 +112,10 @@ Helpful script for tagging and pushing
 ```
 git push origin LAE_34_STABLE
 git push origin LAE_34_PACKAGE
-git push github LAE_34_STABLE
-git push github LAE_34_PACKAGE
 git push origin v3.4.3-LAE14.0.2-base
-git push github v3.4.3-LAE14.0.2-base
 git push origin v3.4.3-LAE14.0.2
-git push github v3.4.3-LAE14.0.2
 git push origin :LAE_1402
-git push github :LAE_1402
 git push origin :LAE_1402_PACKAGE
-git push github :LAE_1402_PACKAGE
 
 git tag -a v3.4.3-LAE14.0.2-base -m 'Moodle v3.4.3-LAE14.0.2 [No plugins]'
 git tag -a v3.4.3-LAE14.0.2 -m 'Moodle v3.4.3-LAE14.0.2'
