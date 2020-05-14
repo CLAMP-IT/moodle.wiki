@@ -1,4 +1,4 @@
-The below example(s) assume upgrading from 3.5.2 to 3.5.3 (LAE15.0.2 to LAE15.0.3).
+The below examples assume upgrading from 3.5.2 to 3.5.3 (LAE15.0.2 to LAE15.0.3).
 
 # Part Zero: Setup local repository
 
