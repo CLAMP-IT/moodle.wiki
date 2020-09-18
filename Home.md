@@ -1,1 +1,2 @@
-Welcome to the moodle wiki!
+* [[Creating a new major release]]
+* [[Integration procedures]]
