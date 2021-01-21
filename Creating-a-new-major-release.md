@@ -10,3 +10,5 @@ These instructions are for creating a new major LAE stable release based on a ne
 8. Merge the helper branch into the new stable branch: `git merge --strategy-option=patience merge_helper_branch`
 9. Resolve merge conflicts and commit. If there are numerous merge conflicts, such as when anonymous forums conflicted with the refactored mod_forum module in 3.7.0, consider backing out the patch, re-rerunning this process, and rebuilding the patch from scratch.
 10. Verify the merge against the new release: `git diff v3.8.0 --stat`
+11. Create a new package branch downstream of the new stable branch: `git checkout -b LAE_38_PACKAGE LAE_38_STABLE`
+12. Manually add the LAE packages by following the instructions here: https://github.com/CLAMP-IT/moodle/wiki/Integration-Procedures#adding-a-new-module-to-a-package-branch
