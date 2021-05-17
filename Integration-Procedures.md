@@ -17,7 +17,7 @@ The below examples assume upgrading from 3.5.2 to 3.5.3 (LAE15.0.2 to LAE15.0.3)
 1. `git merge v3.5.3` (merge in new core code)
 1. At this point integrate any CLAMP-specific fixes via cherry-pick. (We do not rebase because historically they don’t work well with subtree merges)
     - Look for changes in Redmine issues with their target instance set to the new release.
-1. Update the readme file. In vim:
+1. Update the LAE_readme.md file. In vim:
     - `:%s/3.5.2/3.5.3/g`
     - `:%s/15.0.2/15.0.3/g`
 1.  Test (push to GitHub and let Travis do the rest)
